@@ -1,16 +1,16 @@
   			 
-# ESCUELA SUPERIOR POLITÉCNICA DEL LITORAL 
-# FACULTAD DE INGENIERÍA EN ELECTRICIDAD Y COMPUTACIÓN
+## ESCUELA SUPERIOR POLITÉCNICA DEL LITORAL 
+## FACULTAD DE INGENIERÍA EN ELECTRICIDAD Y COMPUTACIÓN
 
-Sistemas Distribuidos
+## Sistemas Distribuidos
 Proyecto Final
  
-Proyecto
+## Proyecto
 Sistema de mensajería 
 Librería SMACK-XMPP
  
  
-Grupo
+## Grupo
 William Coronel Delgado
 Jorge García Hinojosa
 
