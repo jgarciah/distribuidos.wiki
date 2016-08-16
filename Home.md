@@ -4,23 +4,23 @@ ESCUELA SUPERIOR POLITÉCNICA DEL LITORAL
  
  
  
-## Sistemas Distribuidos
-## Proyecto Final
-##  
-## Proyecto
-## Sistema de mensajería 
-## Librería SMACK-XMPP
-##  
-##  
-## Grupo
-## William Coronel Delgado
-## Jorge García Hinojosa
+### ## ## Sistemas Distribuidos
+### ## ## Proyecto Final
+### ## ##  
+### ## ## Proyecto
+### ## ## Sistema de mensajería 
+### ## ## Librería SMACK-XMPP
+### ## ##  
+### ## ##  
+### ## ## Grupo
+### ## ## William Coronel Delgado
+### ## ## Jorge García Hinojosa
 
-##  
-##  Guayaquil, Agosto 16, 2016
-## 1st Term
+### ## ##  
+### ## ##  Guayaquil, Agosto 16, 2016
+### ## ## 1st Term
 
-## Definición del problema
+### ## ## Definición del problema
  
 Definir un sistema de mensajería instantánea con la habilidad de almacenar remotamente un log de conversaciones, teniendo en cuenta el problema que es definir el mejor middleware a usar en el proyecto para su diseño, elaboracion e implementacion de acuerdo a los parámetros realizados en la propuesta del proyecto.
 
